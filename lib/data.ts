@@ -15,7 +15,7 @@ export const links = [
 
 export const experiencesData = [
   {
-    title: "Backend Developer (CloudTechTiq)",
+    title: "Software Engineer (CloudTechTiq)",
     location: "Jaipur, Rajasthan",
     description:
       "I build and scale a multi-tenant SaaS platform — designing secure multi-factor authentication and access control, AI-powered customer-support features (grammar correction and smart suggestions), and a real-time notification system with email/SMS fallbacks. I built a scalable background-job system for routine emails and reports, hardened API security against unauthorized access, and automated deployments for smoother, faster releases.",
@@ -23,7 +23,7 @@ export const experiencesData = [
     date: "October 2024 - present",
   },
   {
-    title: "Backend Developer (Radixlink)",
+    title: "Software Engineer (Radixlink)",
     location: "Chandler, Arizona",
     description:
       "I built an AI-driven invoice-automation tool that extracted and organized invoice data to cut manual work and errors, and developed a Central Authentication System with multi-factor auth, role-based access, and Stripe-powered payments. I set up disaster-recovery plans, tuned database performance for reliability, and automated testing and deployment with a CI/CD pipeline that sped up releases while optimizing cloud resource usage.",

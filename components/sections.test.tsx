@@ -81,7 +81,7 @@ describe("About", () => {
     withProviders(<About />);
     expect(screen.getByRole("heading", { name: /about/i })).toBeInTheDocument();
     expect(
-      screen.getByRole("link", { name: /backend and full-stack roles/i }),
+      screen.getByRole("link", { name: /software engineering roles/i }),
     ).toHaveAttribute("href", "#contact");
   });
 });

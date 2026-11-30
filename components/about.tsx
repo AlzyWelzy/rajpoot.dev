@@ -17,7 +17,7 @@ export default function About() {
       <SectionHeading>About me</SectionHeading>
 
       <p className="mb-3">
-        I&apos;m a <span className="font-medium">backend developer</span> who
+        I&apos;m a <span className="font-medium">software engineer</span> who
         enjoys building systems that are{" "}
         <span className="font-medium">
           scalable, secure, and quietly reliable
@@ -51,7 +51,7 @@ export default function About() {
         <span className="font-medium">Master of Computer Applications</span> at
         Jain University after completing my BCA at Bundelkhand University, and I
         never stop <span className="underline">learning</span> — a new
-        framework, a cloud service, or a better way to architect a backend.
+        framework, a cloud service, or a better way to architect a system.
         I&apos;m open to{" "}
         <Link
           href="#contact"
@@ -59,7 +59,7 @@ export default function About() {
           prefetch={false}
           className="font-medium underline underline-offset-2 hover:text-gray-950 dark:hover:text-white"
         >
-          backend and full-stack roles
+          software engineering roles
         </Link>{" "}
         where I can build things that scale.
       </p>

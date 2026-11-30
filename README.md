@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/AlzyWelzy/rajpoot.dev/actions/workflows/ci.yml/badge.svg)](https://github.com/AlzyWelzy/rajpoot.dev/actions/workflows/ci.yml)
 
-Personal portfolio of **Manvendra Rajpoot**, a Backend Developer. Built with a modern, SEO‑first Next.js stack.
+Personal portfolio of **Manvendra Rajpoot**, a Software Engineer. Built with a modern, SEO‑first Next.js stack.
 
 Live at **[rajpoot.dev](https://www.rajpoot.dev)**.
 

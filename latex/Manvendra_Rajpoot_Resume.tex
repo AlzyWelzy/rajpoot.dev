@@ -1,9 +1,9 @@
 %==============================================================
 %  MANVENDRA RAJPOOT — RESUME
 %
-%  COMPILER: XeLaTeX (required for the Carlito/Calibri font).
-%    - Overleaf: Menu (top-left) -> Compiler -> XeLaTeX
-%    - Local:    xelatex Manvendra_Rajpoot_Resume.tex
+%  COMPILER: LuaLaTeX (XeLaTeX also works; both load Carlito via fontspec).
+%    - Overleaf: Menu (top-left) -> Compiler -> LuaLaTeX
+%    - Local:    lualatex Manvendra_Rajpoot_Resume.tex
 %  Compiling with plain pdflatex falls back to Helvetica.
 %
 %  FONT: Carlito = Google's metric-identical clone of Calibri.
@@ -22,10 +22,10 @@
 % ---------- layout ----------
 \usepackage[margin=0.5in]{geometry}
 
-% ---------- font: Carlito (Calibri clone) via XeLaTeX ----------
+% ---------- font: Carlito (Calibri clone) via LuaLaTeX/XeLaTeX ----------
 \usepackage{iftex}
 \ifPDFTeX
-  % FALLBACK ONLY (pdflatex cannot load Carlito) — use XeLaTeX!
+  % FALLBACK ONLY (pdflatex cannot load Carlito) — use LuaLaTeX!
   \usepackage[T1]{fontenc}
   \usepackage{helvet}
   \renewcommand{\familydefault}{\sfdefault}
@@ -100,7 +100,7 @@
 % ---------- experience ----------
 \section{Experience}
 
-\entry{Backend Developer}{CloudTechTiq}{Nov 2024 -- Present}
+\entry{Software Engineer}{CloudTechTiq}{Nov 2024 -- Present}
 \begin{itemize}
   \item Architected a multi-tenant hosting and billing/ERP SaaS on \textbf{Django
         REST Framework} spanning 25+ apps and 230+ ViewSets under a unified
@@ -132,7 +132,7 @@
         and a GitHub Actions pipeline publishing to GHCR.
 \end{itemize}
 
-\entry{Backend Developer}{Radixlink}{Jun 2023 -- Sep 2024}
+\entry{Software Engineer}{Radixlink}{Jun 2023 -- Sep 2024}
 \begin{itemize}
   \item Built Rosterly, a multi-tenant workforce/payroll SaaS (\textbf{Django} 4.2
         + \textbf{FastAPI}, 16 apps, 237 REST endpoints) with schema-per-tenant

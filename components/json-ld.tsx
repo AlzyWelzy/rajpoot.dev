@@ -49,10 +49,10 @@ export default function JsonLd() {
         knowsLanguage: ["English", "Hindi"],
         hasOccupation: {
           "@type": "Occupation",
-          name: "Backend Developer",
+          name: siteConfig.jobTitle,
           occupationalCategory: "15-1252",
           description:
-            "Builds scalable, secure backend systems, AI automation, robust APIs, and cloud infrastructure.",
+            "Designs and builds scalable, secure software systems: backend services, robust APIs, AI automation, and cloud infrastructure.",
           skills: skills.join(", "),
         },
         worksFor: {

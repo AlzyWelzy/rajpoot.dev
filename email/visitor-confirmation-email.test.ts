@@ -19,7 +19,7 @@ describe("visitorConfirmationEmail", () => {
       "If you need to add anything, feel free to reply directly to this email.",
     );
     expect(text).toContain("Test User");
-    expect(text).toContain("As an experienced backend developer");
+    expect(text).toContain("As an experienced software engineer");
     // The plaintext alternative must stay free of markup, or clients that
     // prefer it will show tags to the reader.
     expect(text).not.toContain("<");

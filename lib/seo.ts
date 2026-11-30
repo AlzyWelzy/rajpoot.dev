@@ -3,16 +3,16 @@ import { contentUpdated } from "./generated/content-updated";
 export const siteConfig = {
   name: "Manvendra Rajpoot",
   shortName: "Manvendra",
-  jobTitle: "Backend Developer",
+  jobTitle: "Software Engineer",
   // Full résumé headline — used for OG image, hero, and rich phrasing.
-  roleline: "Backend Developer · Automation & AI · Cloud Engineering",
+  roleline: "Software Engineer · Backend Systems · AI & Cloud",
   // Condensed headline for the <title> tag, which search engines truncate
   // around 60 characters — `roleline` plus the name would blow past that.
-  roleShort: "Backend Developer (AI & Cloud)",
+  roleShort: "Software Engineer (Backend & AI)",
   tagline:
-    "Backend developer building scalable, secure, AI-powered systems and robust APIs.",
+    "Software engineer building scalable, secure, AI-powered systems and robust APIs.",
   description:
-    "Manvendra Rajpoot is a backend developer specializing in AI automation, robust API design, and cloud engineering. He builds scalable, secure, multi-tenant systems with Python, Django, DRF, FastAPI, PostgreSQL, Redis, Docker, and Kubernetes. Explore projects, experience, and get in touch.",
+    "Manvendra Rajpoot is a software engineer specializing in backend systems, robust API design, AI automation, and cloud engineering. He builds scalable, secure, multi-tenant systems with Python, Django, DRF, FastAPI, PostgreSQL, Redis, Docker, and Kubernetes. Explore projects, experience, and get in touch.",
   url: "https://www.rajpoot.dev",
   ogImage: "/opengraph-image",
   email: "manvendra@rajpoot.dev",
@@ -44,7 +44,7 @@ export const siteConfig = {
   // it entirely (no markup rendered); edit `label` to change the wording.
   availability: {
     open: true,
-    label: "Open to backend, AI & cloud roles",
+    label: "Open to software engineering roles",
   },
   // Drives sitemap `lastmod` and JSON-LD `dateModified`. Derived from the last
   // git commit that touched actual content (see scripts/sync-build-meta.mjs)
@@ -57,6 +57,8 @@ export const siteConfig = {
   // Google, so permuted name/role variants only add payload.
   keywords: [
     "Manvendra Rajpoot",
+    "Software Engineer",
+    "Backend Engineer",
     "Backend Developer",
     "Python Developer",
     "Django Developer",
@@ -66,7 +68,7 @@ export const siteConfig = {
     "Cloud Engineer",
     "DevOps Engineer",
     "SaaS Developer",
-    "Software Developer India",
+    "Software Engineer India",
     "rajpoot.dev",
   ],
 } as const;
