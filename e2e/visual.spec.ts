@@ -2,10 +2,13 @@ import { expect, test } from "@playwright/test";
 
 // Visual baselines are committed for Linux only (what CI runs on); locally
 // the comparisons are skipped via `ignoreSnapshots` in playwright.config.ts.
-// To (re)generate baselines, run the suite in the Playwright Docker image:
+// To (re)generate baselines, run the suite in the Playwright Docker image.
+// Its Node no longer bundles corepack, so install the pnpm version pinned in
+// package.json's packageManager field with npm:
 //   docker run --rm -v "$PWD":/work -v /work/node_modules -w /work \
 //     mcr.microsoft.com/playwright:v<playwright-version>-noble \
-//     bash -c "corepack enable && pnpm install --frozen-lockfile && \
+//     bash -c "npm install -g pnpm@<pnpm-version> && \
+//       pnpm install --frozen-lockfile && \
 //       CI=1 pnpm exec playwright test e2e/visual.spec.ts --update-snapshots"
 
 async function openWithTheme(
